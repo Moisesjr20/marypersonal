@@ -1,0 +1,6 @@
+{
+  "name": "Mary Menezes - Personal Trainer",
+  "description": "Link na Bio oficial de Mary Menezes, Personal Trainer em Fortaleza. Treino Funcional, Personal Individual e Consultoria Fitness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
