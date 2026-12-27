@@ -192,23 +192,24 @@ export default function App() {
   };
 
   return (
-    <div id="bio_app_root" className="min-h-screen w-full bg-[#050505] text-white flex flex-col md:flex-row justify-center items-center p-0 md:p-6 lg:p-12 font-sans relative overflow-hidden">
+    <div id="bio_app_root" className="min-h-screen w-full bg-black text-white flex flex-col md:flex-row justify-center items-center p-0 md:p-6 lg:p-12 font-sans relative overflow-hidden">
       
       {/* Background ambient glowing elements */}
-      <div id="bg_glow_magenta" className="absolute top-[-10%] left-[-10%] w-[50%] h-[50%] rounded-full bg-[#FF00C8] opacity-15 blur-[120px] pointer-events-none"></div>
-      <div id="bg_glow_purple" className="absolute bottom-[-10%] right-[-10%] w-[60%] h-[60%] rounded-full bg-[#6A0DAD] opacity-20 blur-[150px] pointer-events-none"></div>
-      <div id="bg_glow_accent" className="absolute top-[40%] right-[20%] w-[30%] h-[30%] rounded-full bg-[#D4F000] opacity-5 blur-[100px] pointer-events-none"></div>
+      <div id="bg_glow_magenta" className="absolute top-[-10%] left-[-10%] w-[50%] h-[50%] rounded-full bg-brand-pink opacity-15 blur-[120px] pointer-events-none"></div>
+      <div id="bg_glow_purple" className="absolute bottom-[-10%] right-[-10%] w-[60%] h-[60%] rounded-full bg-brand-purple opacity-20 blur-[150px] pointer-events-none"></div>
+      <div id="bg_glow_accent" className="absolute top-[40%] right-[20%] w-[30%] h-[30%] rounded-full bg-brand-peach opacity-5 blur-[100px] pointer-events-none"></div>
 
       {/* DESKTOP BRAND PRESENTATION & VALUE PROPOSITION (Visible only on medium/large screens) */}
       <div id="desktop_presentation_container" className="hidden md:flex flex-col max-w-lg lg:max-w-xl mr-8 lg:mr-16 text-left z-10 px-4">
-        <div id="desktop_badge" className="inline-flex items-center gap-2 bg-[#FF00C8]/10 border border-[#FF00C8]/30 px-3 py-1.5 rounded-full text-xs font-semibold text-[#FF00C8] mb-4 w-fit tracking-wider uppercase">
+        <div id="desktop_badge" className="inline-flex items-center gap-2 bg-brand-pink/10 border border-brand-pink/30 px-3 py-1.5 rounded-full text-xs font-semibold text-brand-pink mb-4 w-fit tracking-wider uppercase">
           <Zap className="w-3.5 h-3.5 animate-bounce" /> Portal de Atendimento Oficial
         </div>
-        <h1 id="desktop_title" className="font-display font-black text-4xl lg:text-5xl text-white leading-none mb-4">
-          Mary Menezes <br />
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FF00C8] via-[#a814ff] to-[#D4F000]">
-            Personal Trainer
-          </span>
+        <h1 id="desktop_title" className="mb-4">
+          <img
+            src="/logo.png"
+            alt="Mary Menezes Personal Trainer"
+            className="w-full max-w-md"
+          />
         </h1>
         <p id="desktop_description" className="text-neutral-400 text-base lg:text-lg mb-8 leading-relaxed">
           Otimizado para transformar corpos e mentes. Este é o portal interativo de bio link para as alunas do <strong className="text-white">#TeamMary</strong> em Fortaleza. Treino funcional focado, personalizado e com resultados reais.
@@ -216,15 +217,15 @@ export default function App() {
 
         {/* Benefits Cards */}
         <div id="desktop_benefits_grid" className="grid grid-cols-2 gap-4 mb-8">
-          <div id="benefit_card_1" className="bg-[#0A0A0A] border border-neutral-800 p-4 rounded-2xl flex flex-col gap-2 hover:border-[#FF00C8]/30 transition-all">
-            <div className="p-2 bg-[#FF00C8]/10 text-[#FF00C8] rounded-xl w-fit">
+          <div id="benefit_card_1" className="bg-[#0A0A0A] border border-neutral-800 p-4 rounded-2xl flex flex-col gap-2 hover:border-brand-pink/30 transition-all">
+            <div className="p-2 bg-brand-pink/10 text-brand-pink rounded-xl w-fit">
               <Dumbbell className="w-5 h-5" />
             </div>
             <h3 className="font-bold text-sm text-white">Treino Funcional</h3>
             <p className="text-xs text-neutral-400">Metodologia exclusiva de alto gasto calórico e definição.</p>
           </div>
-          <div id="benefit_card_2" className="bg-[#0A0A0A] border border-neutral-800 p-4 rounded-2xl flex flex-col gap-2 hover:border-[#6A0DAD]/30 transition-all">
-            <div className="p-2 bg-[#6A0DAD]/10 text-[#6A0DAD] rounded-xl w-fit">
+          <div id="benefit_card_2" className="bg-[#0A0A0A] border border-neutral-800 p-4 rounded-2xl flex flex-col gap-2 hover:border-brand-purple/30 transition-all">
+            <div className="p-2 bg-brand-purple/10 text-brand-purple rounded-xl w-fit">
               <User className="w-5 h-5" />
             </div>
             <h3 className="font-bold text-sm text-white">100% Personalizado</h3>
@@ -233,10 +234,10 @@ export default function App() {
         </div>
 
         {/* Dynamic Tips section */}
-        <div id="desktop_tip_banner" className="bg-[#FF00C8]/5 border border-[#FF00C8]/20 p-4 rounded-2xl flex items-start gap-3">
+        <div id="desktop_tip_banner" className="bg-brand-pink/5 border border-brand-pink/20 p-4 rounded-2xl flex items-start gap-3">
           <span className="text-2xl mt-0.5">💡</span>
           <div>
-            <h4 className="font-semibold text-xs text-[#FF00C8] uppercase tracking-wider">Dica da Mary para hoje:</h4>
+            <h4 className="font-semibold text-xs text-brand-pink uppercase tracking-wider">Dica da Mary para hoje:</h4>
             <p className="text-xs text-neutral-400 mt-1 leading-normal">
               "A consistência supera a intensidade. Não espere a motivação aparecer para treinar, crie o hábito e colha os resultados!"
             </p>
@@ -259,7 +260,15 @@ export default function App() {
           
           {/* PROFILE / HERO HEADER */}
           <div id="profile_header_section" className="flex flex-col items-center text-center mt-4">
-            
+
+            {/* Brand logo */}
+            <img
+              id="profile_logo"
+              src="/logo.png"
+              alt="Mary Personal Trainer - Disciplina, força, a sua melhor versão"
+              className="md:hidden w-full max-w-[300px] mb-5"
+            />
+
             {/* Interactive Profile Photo Container with Stories Gradient Ring */}
             <button 
               id="stories_ring_trigger"
@@ -267,7 +276,7 @@ export default function App() {
               className="relative group focus:outline-none transition-transform active:scale-95"
             >
               {/* Instagram Stories Gradient Border Ring */}
-              <div className="absolute inset-0 -m-[4px] rounded-full bg-gradient-to-tr from-[#6A0DAD] via-[#FF00C8] to-[#D4F000] animate-spin-slow group-hover:scale-105 transition-transform"></div>
+              <div className="absolute inset-0 -m-[4px] rounded-full bg-gradient-to-tr from-brand-purple via-brand-pink to-brand-peach animate-spin-slow group-hover:scale-105 transition-transform"></div>
               
               {/* Inner gap */}
               <div className="absolute inset-0 -m-[2px] rounded-full bg-[#0A0A0A]"></div>
@@ -282,7 +291,7 @@ export default function App() {
               </div>
 
               {/* Live Story Pulsing Badge */}
-              <span className="absolute bottom-0 right-0 bg-[#FF00C8] text-[9px] font-bold text-white px-2 py-0.5 rounded-full border-2 border-[#0A0A0A] animate-pulse">
+              <span className="absolute bottom-0 right-0 bg-brand-pink text-[9px] font-bold text-white px-2 py-0.5 rounded-full border-2 border-[#0A0A0A] animate-pulse">
                 STORY
               </span>
             </button>
@@ -292,8 +301,8 @@ export default function App() {
               Mary Menezes
             </h2>
             <div id="profile_sub" className="flex items-center gap-1.5 mt-1">
-              <span className="h-2 w-2 rounded-full bg-[#D4F000] animate-ping"></span>
-              <span className="text-[#FF00C8] font-bold text-xs tracking-wider uppercase">
+              <span className="h-2 w-2 rounded-full bg-brand-peach animate-ping"></span>
+              <span className="text-brand-pink font-bold text-xs tracking-wider uppercase">
                 PERSONAL TRAINER
               </span>
             </div>
@@ -305,7 +314,7 @@ export default function App() {
 
             {/* Social Badge */}
             <div id="profile_hashtag" className="mt-3 inline-flex items-center gap-1 bg-neutral-900 px-3 py-1 rounded-full border border-neutral-800 text-[10px] text-neutral-300 font-mono">
-              <span className="text-[#FF00C8]">#</span>TeamMaryPersonalTrainer
+              <span className="text-brand-pink">#</span>TeamMaryPersonalTrainer
             </div>
           </div>
 
@@ -313,16 +322,16 @@ export default function App() {
           <div id="metrics_bar" className="grid grid-cols-3 gap-2 bg-[#0F0F0F] border border-neutral-800 rounded-2xl p-3 text-center">
             <div className="flex flex-col items-center">
               <span className="text-xs text-neutral-500 uppercase tracking-widest font-semibold font-display">Exp</span>
-              <span className="text-sm font-black text-[#D4F000] mt-0.5">+5 Anos</span>
+              <span className="text-sm font-black text-brand-peach mt-0.5">+5 Anos</span>
             </div>
             <div className="flex flex-col items-center border-x border-neutral-800/60">
               <span className="text-xs text-neutral-500 uppercase tracking-widest font-semibold font-display font-sans">Alunas</span>
-              <span className="text-sm font-black text-[#FF00C8] mt-0.5">+500</span>
+              <span className="text-sm font-black text-brand-pink mt-0.5">+500</span>
             </div>
             <div className="flex flex-col items-center">
               <span className="text-xs text-neutral-500 uppercase tracking-widest font-semibold font-display">Local</span>
               <span className="text-sm font-black text-white mt-0.5 flex items-center gap-0.5 justify-center">
-                <MapPin className="w-3 h-3 text-[#FF00C8] inline" /> For
+                <MapPin className="w-3 h-3 text-brand-pink inline" /> For
               </span>
             </div>
           </div>
@@ -336,7 +345,7 @@ export default function App() {
               href={`${WHATSAPP_BASE_URL}?text=Ola%20Mary!%20Quero%20saber%20mais%20sobre%20o%20Treino%20Funcional%20em%20Grupo.%20Quais%20sao%20os%20horarios%20e%20valores?`}
               target="_blank"
               rel="noopener noreferrer"
-              className="group relative flex items-center gap-3 bg-[#FF00C8] hover:bg-[#E000B0] text-white p-4 rounded-2xl shadow-lg transition-all duration-300 hover:scale-[1.02] active:scale-[0.98] overflow-hidden"
+              className="group relative flex items-center gap-3 bg-brand-pink hover:bg-brand-pink-dark text-white p-4 rounded-2xl shadow-lg transition-all duration-300 hover:scale-[1.02] active:scale-[0.98] overflow-hidden"
             >
               {/* Button light effect overlay */}
               <div className="absolute inset-0 bg-white/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
@@ -349,7 +358,7 @@ export default function App() {
                   <span className="font-display font-extrabold text-sm uppercase tracking-wide">
                     Treino Funcional em Grupo
                   </span>
-                  <span className="bg-black/20 text-[#D4F000] text-[9px] font-bold px-1.5 py-0.5 rounded">FIT</span>
+                  <span className="bg-black/20 text-brand-peach text-[9px] font-bold px-1.5 py-0.5 rounded">FIT</span>
                 </div>
                 <p className="text-[11px] text-white/85 truncate mt-0.5">
                   Treinos dinâmicos de alta intensidade em Fortaleza
@@ -364,7 +373,7 @@ export default function App() {
               href={`${WHATSAPP_BASE_URL}?text=Ola%20Mary!%20Quero%20saber%20mais%20sobre%20o%20acompanhamento%20de%20Personal%20Trainer%20Individual.%20Tem%20vagas%20disponiveis?`}
               target="_blank"
               rel="noopener noreferrer"
-              className="group relative flex items-center gap-3 bg-[#6A0DAD] hover:bg-[#590B96] text-white p-4 rounded-2xl shadow-lg transition-all duration-300 hover:scale-[1.02] active:scale-[0.98] overflow-hidden"
+              className="group relative flex items-center gap-3 bg-brand-purple hover:bg-brand-purple-dark text-white p-4 rounded-2xl shadow-lg transition-all duration-300 hover:scale-[1.02] active:scale-[0.98] overflow-hidden"
             >
               <div className="absolute inset-0 bg-white/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
               
@@ -376,7 +385,7 @@ export default function App() {
                   <span className="font-display font-extrabold text-sm uppercase tracking-wide">
                     Personal Trainer Individual
                   </span>
-                  <span className="bg-[#D4F000] text-black text-[9px] font-extrabold px-1.5 py-0.5 rounded">VIP</span>
+                  <span className="bg-brand-peach text-black text-[9px] font-extrabold px-1.5 py-0.5 rounded">VIP</span>
                 </div>
                 <p className="text-[11px] text-white/85 truncate mt-0.5">
                   Acompanhamento 100% focado no seu corpo e metas
@@ -389,22 +398,22 @@ export default function App() {
             <button 
               id="btn_locations_modal"
               onClick={() => setIsLocationOpen(true)}
-              className="group relative flex items-center gap-3 bg-[#0A0A0A] border-2 border-[#FF00C8] hover:bg-neutral-900 text-white p-4 rounded-2xl shadow-lg transition-all duration-300 hover:scale-[1.02] active:scale-[0.98] overflow-hidden cursor-pointer"
+              className="group relative flex items-center gap-3 bg-[#0A0A0A] border-2 border-brand-pink hover:bg-neutral-900 text-white p-4 rounded-2xl shadow-lg transition-all duration-300 hover:scale-[1.02] active:scale-[0.98] overflow-hidden cursor-pointer"
             >
-              <div className="absolute inset-0 bg-[#FF00C8]/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+              <div className="absolute inset-0 bg-brand-pink/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
               
-              <div className="flex items-center justify-center bg-[#FF00C8]/10 text-[#FF00C8] p-2.5 rounded-xl shrink-0">
+              <div className="flex items-center justify-center bg-brand-pink/10 text-brand-pink p-2.5 rounded-xl shrink-0">
                 <MapPin className="w-5 h-5" />
               </div>
               <div className="flex-1 text-left min-w-0">
                 <span className="font-display font-extrabold text-sm uppercase tracking-wide text-white block">
                   Localização / Horários
                 </span>
-                <p className="text-[11px] text-[#FF00C8] truncate mt-0.5 font-semibold">
+                <p className="text-[11px] text-brand-pink truncate mt-0.5 font-semibold">
                   Aterro Beira Mar, Cocó e Domicílio
                 </p>
               </div>
-              <span className="bg-[#FF00C8]/10 text-[#FF00C8] text-[9px] font-bold px-2 py-1 rounded-full border border-[#FF00C8]/20 shrink-0">
+              <span className="bg-brand-pink/10 text-brand-pink text-[9px] font-bold px-2 py-1 rounded-full border border-brand-pink/20 shrink-0">
                 VER MAPA
               </span>
             </button>
@@ -437,7 +446,7 @@ export default function App() {
 
           {/* INTERACTIVE CUSTOM MESSAGE GENERATOR (PREMIUM INTERACTIVE WIDGET) */}
           <div id="whatsapp_generator_widget" className="bg-[#0F0F0F] border border-neutral-800 rounded-2xl p-4 flex flex-col gap-3">
-            <div className="flex items-center gap-1.5 text-xs text-[#D4F000] font-bold uppercase tracking-wider">
+            <div className="flex items-center gap-1.5 text-xs text-brand-peach font-bold uppercase tracking-wider">
               <Zap className="w-3.5 h-3.5" /> Monte seu Treino Ideal
             </div>
             <h3 className="font-display font-extrabold text-sm text-white">
@@ -457,13 +466,13 @@ export default function App() {
                   onClick={() => setSelectedGoal(goal)}
                   className={`text-left p-2.5 rounded-xl text-xs font-semibold transition-all duration-200 border cursor-pointer flex items-center justify-between ${
                     selectedGoal === goal 
-                      ? 'bg-[#FF00C8]/10 border-[#FF00C8] text-[#FF00C8]' 
-                      : 'bg-[#050505] border-neutral-800 text-neutral-400 hover:border-neutral-700'
+                      ? 'bg-brand-pink/10 border-brand-pink text-brand-pink' 
+                      : 'bg-black border-neutral-800 text-neutral-400 hover:border-neutral-700'
                   }`}
                 >
                   <span className="truncate">{goal}</span>
                   {selectedGoal === goal && (
-                    <span className="h-1.5 w-1.5 rounded-full bg-[#FF00C8] shrink-0 ml-1"></span>
+                    <span className="h-1.5 w-1.5 rounded-full bg-brand-pink shrink-0 ml-1"></span>
                   )}
                 </button>
               ))}
@@ -472,7 +481,7 @@ export default function App() {
             {/* Simulated chat preview of the WhatsApp text */}
             <div id="goal_msg_preview" className="bg-neutral-900 border border-neutral-800/50 p-2.5 rounded-xl mt-1 text-[11px] text-neutral-400 leading-normal relative">
               <div className="absolute top-[-6px] left-4 border-x-4 border-x-transparent border-b-6 border-b-neutral-900"></div>
-              <span className="text-[#FF00C8] font-bold">Mensagem gerada: </span>
+              <span className="text-brand-pink font-bold">Mensagem gerada: </span>
               "Olá Mary! Gostaria de agendar uma aula experimental focado em <strong className="text-white font-semibold">{selectedGoal}</strong>..."
             </div>
 
@@ -482,15 +491,15 @@ export default function App() {
               href={getCustomMessageUrl()}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center justify-center gap-2 bg-gradient-to-r from-[#FF00C8] to-[#6A0DAD] text-white font-display font-extrabold text-xs uppercase tracking-wider py-3 px-4 rounded-xl shadow-md transition-all hover:brightness-110 active:scale-95"
+              className="flex items-center justify-center gap-2 bg-gradient-to-r from-brand-pink to-brand-purple text-white font-display font-extrabold text-xs uppercase tracking-wider py-3 px-4 rounded-xl shadow-md transition-all hover:brightness-110 active:scale-95"
             >
               <Phone className="w-3.5 h-3.5 fill-white" /> Enviar Mensagem Customizada
             </a>
           </div>
 
           {/* RESTRUCTURED HIGH-IMPACT FINAL CTA BUTTON */}
-          <div id="final_cta_panel" className="relative bg-gradient-to-tr from-[#0F0F0F] to-[#0A0A0A] border-2 border-dashed border-[#FF00C8]/40 rounded-2xl p-4 text-center overflow-hidden">
-            <div className="absolute top-0 right-0 bg-[#FF00C8]/10 text-[#FF00C8] text-[9px] font-bold px-2.5 py-1 rounded-bl-xl border-l border-b border-[#FF00C8]/20 tracking-widest uppercase">
+          <div id="final_cta_panel" className="relative bg-gradient-to-tr from-[#0F0F0F] to-[#0A0A0A] border-2 border-dashed border-brand-pink/40 rounded-2xl p-4 text-center overflow-hidden">
+            <div className="absolute top-0 right-0 bg-brand-pink/10 text-brand-pink text-[9px] font-bold px-2.5 py-1 rounded-bl-xl border-l border-b border-brand-pink/20 tracking-widest uppercase">
               #TeamMary
             </div>
             
@@ -499,7 +508,7 @@ export default function App() {
               Pronta para sua transformação?
             </h3>
             <p className="text-neutral-400 text-xs mt-1 mb-3.5 max-w-[240px] mx-auto leading-normal">
-              Garanta sua <strong className="text-[#D4F000]">Aula Experimental Grátis</strong> no treino coletivo!
+              Garanta sua <strong className="text-brand-peach">Aula Experimental Grátis</strong> no treino coletivo!
             </p>
 
             <a
@@ -507,7 +516,7 @@ export default function App() {
               href={`${WHATSAPP_BASE_URL}?text=Ola%20Mary!%20Quero%20me%20juntar%20ao%20%23TeamMaryPersonalTrainer%20e%20agendar%20minha%20aula%20experimental%20gratis.`}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-[#FF00C8] text-white font-display font-black text-sm uppercase tracking-wide py-3 px-6 rounded-xl shadow-lg shadow-[#FF00C8]/20 animate-pulse hover:animate-none transition-all duration-300 hover:scale-[1.03]"
+              className="inline-flex items-center gap-2 bg-brand-pink text-white font-display font-black text-sm uppercase tracking-wide py-3 px-6 rounded-xl shadow-lg shadow-brand-pink/20 animate-pulse hover:animate-none transition-all duration-300 hover:scale-[1.03]"
             >
               💬 Entre para o #TeamMary
             </a>
@@ -516,12 +525,12 @@ export default function App() {
           {/* SOCIAL PROOF / ALUNA TESTIMONIAL CAROUSEL */}
           <div id="testimonials_carousel_container" className="bg-[#0F0F0F] border border-neutral-800 rounded-2xl p-4 flex flex-col gap-3 relative">
             <div className="flex items-center justify-between">
-              <span className="text-[#FF00C8] font-bold text-xs uppercase tracking-wider font-display">
+              <span className="text-brand-pink font-bold text-xs uppercase tracking-wider font-display">
                 Depoimentos Reais
               </span>
               
               {/* Star Rating */}
-              <div className="flex gap-0.5 text-[#D4F000]">
+              <div className="flex gap-0.5 text-brand-peach">
                 {[...Array(5)].map((_, i) => (
                   <Star key={i} className="w-3.5 h-3.5 fill-current" />
                 ))}
@@ -547,7 +556,7 @@ export default function App() {
                   <h4 className="font-bold text-xs text-white truncate">
                     {TESTIMONIALS[testimonialIndex].name} <span className="text-[10px] text-neutral-500 font-normal">({TESTIMONIALS[testimonialIndex].age})</span>
                   </h4>
-                  <p className="text-[10px] text-[#D4F000] font-semibold truncate">
+                  <p className="text-[10px] text-brand-peach font-semibold truncate">
                     🎯 {TESTIMONIALS[testimonialIndex].achievement}
                   </p>
                 </div>
@@ -562,7 +571,7 @@ export default function App() {
                   <button
                     key={idx}
                     onClick={() => setTestimonialIndex(idx)}
-                    className={`h-1.5 rounded-full transition-all duration-300 ${testimonialIndex === idx ? 'w-4 bg-[#FF00C8]' : 'w-1.5 bg-neutral-700'}`}
+                    className={`h-1.5 rounded-full transition-all duration-300 ${testimonialIndex === idx ? 'w-4 bg-brand-pink' : 'w-1.5 bg-neutral-700'}`}
                   />
                 ))}
               </div>
@@ -593,7 +602,7 @@ export default function App() {
                 href="https://instagram.com" 
                 target="_blank" 
                 rel="noopener noreferrer" 
-                className="hover:text-[#FF00C8] transition-colors p-2 bg-neutral-900 rounded-full border border-neutral-800"
+                className="hover:text-brand-pink transition-colors p-2 bg-neutral-900 rounded-full border border-neutral-800"
               >
                 <Instagram className="w-4 h-4" />
               </a>
@@ -649,7 +658,7 @@ export default function App() {
                 animate={{ y: 0 }}
                 exit={{ y: "100%" }}
                 transition={{ type: "spring", damping: 25, stiffness: 220 }}
-                className="bg-[#0F0F0F] border-t-2 border-[#FF00C8] w-full rounded-t-[30px] p-5 max-h-[85%] overflow-y-auto"
+                className="bg-[#0F0F0F] border-t-2 border-brand-pink w-full rounded-t-[30px] p-5 max-h-[85%] overflow-y-auto"
                 onClick={(e) => e.stopPropagation()}
               >
                 {/* Drag handle */}
@@ -657,7 +666,7 @@ export default function App() {
 
                 <div className="flex items-center justify-between mb-4">
                   <div className="flex items-center gap-2">
-                    <MapPin className="text-[#FF00C8] w-5 h-5" />
+                    <MapPin className="text-brand-pink w-5 h-5" />
                     <h3 className="font-display font-black text-lg text-white uppercase tracking-tight">
                       Onde Treinamos?
                     </h3>
@@ -682,7 +691,7 @@ export default function App() {
                       className="bg-[#0A0A0A] border border-neutral-800 p-3.5 rounded-xl flex flex-col gap-2 relative overflow-hidden"
                     >
                       {/* Left color bar */}
-                      <div className={`absolute left-0 inset-y-0 w-1 ${i === 0 ? 'bg-[#FF00C8]' : i === 1 ? 'bg-[#6A0DAD]' : 'bg-[#D4F000]'}`}></div>
+                      <div className={`absolute left-0 inset-y-0 w-1 ${i === 0 ? 'bg-brand-pink' : i === 1 ? 'bg-brand-purple' : 'bg-brand-peach'}`}></div>
 
                       <div className="flex items-start justify-between pl-1">
                         <h4 className="font-bold text-sm text-white">{loc.name}</h4>
@@ -695,12 +704,12 @@ export default function App() {
                         {loc.description}
                       </p>
 
-                      <div className="bg-[#050505] p-2 rounded-lg text-[11px] border border-neutral-900/80 flex flex-col gap-1 pl-2">
+                      <div className="bg-black p-2 rounded-lg text-[11px] border border-neutral-900/80 flex flex-col gap-1 pl-2">
                         <div className="flex items-center gap-1.5 text-neutral-300">
-                          <Clock className="w-3 h-3 text-[#FF00C8]" />
+                          <Clock className="w-3 h-3 text-brand-pink" />
                           <span>{loc.days}</span>
                         </div>
-                        <div className="flex items-center gap-1.5 text-[#D4F000]">
+                        <div className="flex items-center gap-1.5 text-brand-peach">
                           <Zap className="w-3 h-3" />
                           <span>{loc.hours}</span>
                         </div>
@@ -712,7 +721,7 @@ export default function App() {
                         rel="noopener noreferrer"
                         className="inline-flex items-center justify-center gap-1.5 bg-neutral-900 border border-neutral-800 hover:bg-neutral-800 text-white font-semibold text-xs py-2 px-3 rounded-lg mt-1 text-center transition-colors"
                       >
-                        <Map className="w-3.5 h-3.5 text-[#FF00C8]" />
+                        <Map className="w-3.5 h-3.5 text-brand-pink" />
                         <span>Ver no Google Maps</span>
                         <ExternalLink className="w-3 h-3 text-neutral-500" />
                       </a>
@@ -722,7 +731,7 @@ export default function App() {
 
                 <button 
                   onClick={() => setIsLocationOpen(false)}
-                  className="w-full bg-[#FF00C8] hover:bg-[#E000B0] text-white font-display font-extrabold text-xs uppercase tracking-wider py-3 rounded-xl mt-4 transition-colors"
+                  className="w-full bg-brand-pink hover:bg-brand-pink-dark text-white font-display font-extrabold text-xs uppercase tracking-wider py-3 rounded-xl mt-4 transition-colors"
                 >
                   Voltar para a BIO
                 </button>
@@ -739,7 +748,7 @@ export default function App() {
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.95 }}
-              className="absolute inset-0 bg-[#050505] z-[100] flex flex-col"
+              className="absolute inset-0 bg-black z-[100] flex flex-col"
             >
               {/* Story Top Progress Bars */}
               <div className="absolute top-4 inset-x-4 flex gap-1 z-50">
@@ -762,7 +771,7 @@ export default function App() {
               {/* Story Header (Mary Info & Close button) */}
               <div className="absolute top-8 inset-x-4 flex items-center justify-between z-50">
                 <div className="flex items-center gap-2">
-                  <div className="w-9 h-9 rounded-full overflow-hidden border border-[#FF00C8]">
+                  <div className="w-9 h-9 rounded-full overflow-hidden border border-brand-pink">
                     <img
                       src="/mary.png"
                       alt="Mary Avatar"
@@ -797,7 +806,7 @@ export default function App() {
 
                 {/* Story Content Bottom Panel */}
                 <div className="absolute bottom-16 inset-x-6 z-20 flex flex-col gap-2">
-                  <span className="bg-[#FF00C8] text-white text-[10px] font-bold px-2.5 py-1 rounded-full w-fit uppercase tracking-widest">
+                  <span className="bg-brand-pink text-white text-[10px] font-bold px-2.5 py-1 rounded-full w-fit uppercase tracking-widest">
                     {stories[activeStoryIndex].tag}
                   </span>
                   <h3 className="font-display font-black text-2xl text-white mt-1">
@@ -818,7 +827,7 @@ export default function App() {
                   href={`${WHATSAPP_BASE_URL}?text=Ola%20Mary!%20Vi%20seus%20stories%20no%20link%20da%20bio%20e%20fiquei%20com%20vontade%20de%20comecar!`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="bg-[#FF00C8] text-white p-2.5 rounded-full hover:scale-105 transition-transform"
+                  className="bg-brand-pink text-white p-2.5 rounded-full hover:scale-105 transition-transform"
                 >
                   <Phone className="w-4 h-4 fill-white" />
                 </a>
